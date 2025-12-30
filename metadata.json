@@ -1,0 +1,7 @@
+{
+  "name": "Lumina AI",
+  "description": "A high-end, minimalist photo enhancement tool that uses Gemini AI to analyze image context and provide professional-grade one-tap retouches.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
